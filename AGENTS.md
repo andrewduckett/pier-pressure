@@ -130,11 +130,12 @@ you write it down. Keep that meaning in code names and reviews.
 
 ### Writing
 
-- **Write for people and agents** using plain language (ISO 24495-1).
-  Readers must be able to find what they need, understand it and use it.
-  This applies to skill instructions, questions, delegated prompts, reports
-  and project documents. Read
-  [Plain language](.agents/skills/lets-shape/references/plain-language.md)
+- **Write for people and agents** with ASD-STE100, Simplified Technical
+  English, followed for about 80% of its rules. Readers must be able to
+  find what they need, understand it and use it. This applies to skill
+  instructions, questions, delegated prompts, reports and project
+  documents. Read the
+  [Writing standard](.agents/skills/lets-shape/references/writing-standard.md)
   before writing or reviewing them. Check wording, structure and design
   against the reader's task. Preserve exact code, commands and formats.
 - **Put scratch files in `.workspace/`** at the repo root, not in `/tmp`
